@@ -1,0 +1,3 @@
+Map is a battleground with pixel grid, that may be different size in different tournaments. Every object on the map has it's own position with `x` and `y` coordinates. Don't try to hardcode coordinates, it may cause troubles in future 😊
+
+Sometimes the battleground generates bullet with random position. Also there are several obstacles on the map, that can slow down your creature's movement to target.
