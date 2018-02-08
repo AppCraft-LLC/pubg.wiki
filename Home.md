@@ -4,7 +4,7 @@ PUBG (original [PUBG](https://www.playbattlegrounds.com/), sorry for using your 
 
 Each algorithm controls a creature (which can be bull, rhino, slug etc.) with an aim to grab bullets and hurt other creatures with it. By killing enemies your creature increases it's IQ.
 
-Take a look at running PUBG [here](http://appcraft.pro/pubg/). Start reading from the Rules section please.
+Take a look at running PUBG [here](http://appcraft.pro/pubg/). Start reading from the [Rules section](https://github.com/AppCraft-LLC/pubg/wiki/Rules) please.
 
 ### How it can be used
 
