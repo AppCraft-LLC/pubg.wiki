@@ -27,6 +27,10 @@ Possible creature's actions are:
     eat    - eat a bullet. No params needed (if no need to show message):
              * { do: actions.eat }
              Costs a lot of energy.
+
+    spell  - make some street magic:
+             * { do: actions.spell }
+             Costs a lot of energy.
 ```
 
 You can add `message` parameter to `params` field of the action structure. The message will be immediately displayed for 3 seconds near the creature. Each message can contain up to 2 lines of 20 chars in each. You can use `\n` char to break lines.
